@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10151d">
+<meta name="description" content="Bengkel Las Berkah Jaya - Angga Pratama. Melayani kanopi, pagar, teralis, railing, dan pekerjaan pengelasan.">
+<title>Bengkel Las Berkah Jaya | Angga Pratama</title>
+<style>
+:root{--bg:#10151d;--surface:#1a222d;--surface2:#202b38;--gold:#f4a62a;--orange:#ff6b21;--white:#f7f7f5;--muted:#c0c7d0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+.wrap{width:min(1140px,92%);margin:auto}header{position:sticky;top:0;z-index:10;background:rgba(16,21,29,.95);backdrop-filter:blur(9px);border-bottom:1px solid #303a46}
+nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:1.05rem;font-weight:900;letter-spacing:1px}.brand b{color:var(--gold)}nav a{color:var(--muted);text-decoration:none;margin-left:20px;font-size:.93rem}nav a:hover{color:var(--gold)}
+.hero{position:relative;overflow:hidden;padding:88px 0 82px;background:radial-gradient(ellipse at 78% 45%,#58351e 0,transparent 30%),linear-gradient(115deg,#111923 0%,#182330 55%,#11151c 100%)}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(16,21,29,.15),transparent 70%)}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
+.kicker{color:var(--gold);font-size:.8rem;font-weight:800;letter-spacing:2.5px;text-transform:uppercase}
+h1{font-size:clamp(2.8rem,6vw,5.2rem);line-height:1.02;letter-spacing:-2px;margin:15px 0 20px}h1 span{color:var(--gold);text-shadow:0 0 24px #f4a62a44}
+.lead{font-size:1.1rem;color:var(--muted);max-width:580px}.buttons{display:flex;flex-wrap:wrap;gap:13px;margin-top:29px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:8px;font-weight:800;text-decoration:none;transition:.2s}.btn:hover{transform:translateY(-2px)}.btn-gold{background:linear-gradient(120deg,var(--gold),#ffca64);color:#171717;box-shadow:0 8px 25px #f4a62a2c}.btn-line{border:1px solid #687584;color:white}
+.visual{position:relative;min-height:370px;border:1px solid #5b4937;border-radius:20px;overflow:hidden;background:radial-gradient(circle at 53% 48%,#75401f 0,#30251e 31%,#18212c 68%);box-shadow:0 24px 65px #0007}
+.visual:before,.visual:after{content:"";position:absolute;width:5px;height:5px;border-radius:50%;background:#ffd36d;box-shadow:0 0 12px 5px #ff8a24;animation:twinkle 1.5s infinite alternate}
+.visual:before{top:22%;left:24%}.visual:after{top:36%;right:18%;animation-delay:.6s}
+.welder-svg{position:absolute;inset:0;width:100%;height:100%}
+.visual-label{position:absolute;left:20px;bottom:18px;background:#0d131bd9;border:1px solid #5b4937;border-radius:9px;padding:9px 13px;font-size:.82rem;color:#f7d7a4;letter-spacing:.7px}
+@keyframes twinkle{from{opacity:.35;transform:scale(.7)}to{opacity:1;transform:scale(1.5)}}
+section{padding:74px 0}.heading{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;margin:0 0 10px}.sub{color:var(--muted);margin:0 0 30px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{background:var(--surface);border:1px solid #303c49;border-radius:14px;padding:24px;transition:.2s}.service:hover{border-color:var(--gold);transform:translateY(-4px)}.service .ico{font-size:2.15rem}.service h3{margin:8px 0}.service p{color:var(--muted);margin:0}
+.about{background:#151e29;border-top:1px solid #273340;border-bottom:1px solid #273340}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}.about-card{padding:27px;border-radius:15px;background:linear-gradient(145deg,#242f3b,#171f2a);border:1px solid #3c4855}.about-card h3{margin-top:0;color:var(--gold)}.about-card p{color:var(--muted)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.contact-item{padding:20px;background:var(--surface);border:1px solid #303c49;border-radius:12px}.contact-item strong{display:block;color:var(--gold);font-size:.82rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:5px}.contact-item p{margin:0;color:var(--white);overflow-wrap:anywhere}
+.callout{margin-top:28px;padding:38px 22px;text-align:center;border-radius:16px;background:linear-gradient(110deg,#8f4b19,#f4a62a);color:#171717}.callout h2{margin:0 0 7px}.callout p{margin:0 0 18px}.callout .btn{background:#111923;color:white}
+footer{text-align:center;padding:24px 0;border-top:1px solid #303a46;color:#99a4b1;font-size:.9rem}
+@media(max-width:760px){nav{padding:15px 0;align-items:flex-start;flex-direction:column}nav a{margin:0 14px 0 0}.hero{padding:58px 0}.hero-grid,.about-grid{grid-template-columns:1fr}.visual{min-height:290px}.services{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <div class="brand">BENGKEL LAS <b>BERKAH JAYA</b></div>
+  <div><a href="#beranda">Beranda</a><a href="#layanan">Layanan</a><a href="#tentang">Tentang</a><a href="#kontak">Kontak</a></div>
+</nav></div></header>
+
+<main>
+<section class="hero" id="beranda"><div class="wrap hero-grid">
+  <div>
+    <div class="kicker">Jasa pengelasan & konstruksi besi</div>
+    <h1>BENGKEL LAS<br><span>BERKAH JAYA</span></h1>
+    <p class="lead">Melayani berbagai kebutuhan pengelasan dan pengerjaan besi untuk rumah maupun tempat usaha. Konsultasikan desain dan kebutuhan pekerjaan Anda bersama kami.</p>
+    <div class="buttons">
+      <a class="btn btn-gold" href="https://wa.me/6285781169871?text=Halo%20Bengkel%20Las%20Berkah%20Jaya%2C%20saya%20ingin%20konsultasi%20pekerjaan%20las." target="_blank" rel="noopener">☏ Hubungi WhatsApp</a>
+      <a class="btn btn-line" href="#layanan">Lihat Layanan</a>
+    </div>
+  </div>
+  <div class="visual" role="img" aria-label="Ilustrasi pekerja las dengan helm las dan percikan api">
+    <svg class="welder-svg" viewBox="0 0 600 430" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <linearGradient id="metal" x2="1" y2="1"><stop stop-color="#9aa5af"/><stop offset=".5" stop-color="#485563"/><stop offset="1" stop-color="#202a35"/></linearGradient>
+        <linearGradient id="cloth" x2="0" y2="1"><stop stop-color="#394957"/><stop offset="1" stop-color="#111923"/></linearGradient>
+        <radialGradient id="glow"><stop stop-color="#fff5bb"/><stop offset=".25" stop-color="#ffb02e"/><stop offset="1" stop-color="#ff6b21" stop-opacity="0"/></radialGradient>
+      </defs>
+      <circle cx="395" cy="235" r="115" fill="url(#glow)" opacity=".75"/>
+      <!-- work table and metal -->
+      <path d="M55 355H560" stroke="#8d9aa5" stroke-width="10" stroke-linecap="round"/>
+      <path d="M95 365v48m420-48v48" stroke="#4e5a66" stroke-width="13"/>
+      <path d="M285 344l90-18 65 16-91 20z" fill="url(#metal)" stroke="#aab4bd" stroke-width="3"/>
+      <!-- worker body -->
+      <path d="M160 420c6-78 34-145 96-169 48-18 111 2 137 49l29 120z" fill="url(#cloth)" stroke="#667482" stroke-width="4"/>
+      <path d="M210 285l-52 60 50 33 57-75z" fill="#273644" stroke="#667482" stroke-width="4"/>
+      <path d="M354 278l54 36-42 57-50-39z" fill="#344553" stroke="#71808d" stroke-width="4"/>
+      <!-- head and helmet -->
+      <ellipse cx="298" cy="177" rx="58" ry="68" fill="#9a6947"/>
+      <path d="M229 170q-10-83 67-98 81 3 80 85l-22-20-98 4z" fill="#202a35" stroke="#8f9ba6" stroke-width="5"/>
+      <path d="M230 145q68-42 145-2l-6 48-132 7z" fill="#d28a25" stroke="#ffc65a" stroke-width="5"/>
+      <path d="M253 159h103l-8 29H260z" fill="#111923" stroke="#e2a13b" stroke-width="4"/>
+      <!-- arms and gloves -->
+      <path d="M370 300l-50 44-43-12-27-32" fill="none" stroke="#a97551" stroke-width="25" stroke-linecap="round"/>
+      <path d="M257 296l-22 20 21 23 24-21z" fill="#202a35" stroke="#85919d" stroke-width="4"/>
+      <path d="M395 319l-20 30-27-10 10-32z" fill="#202a35" stroke="#85919d" stroke-width="4"/>
+      <!-- welding torch -->
+      <path d="M259 318l74-67 21 17-75 68z" fill="url(#metal)" stroke="#c0c7d0" stroke-width="4"/>
+      <path d="M326 260l25-25 15 14-22 27z" fill="#d6dce1"/>
+      <path d="M360 249l36 17" stroke="#fff0b3" stroke-width="5" stroke-linecap="round"/>
+      <!-- sparks -->
+      <g stroke-linecap="round">
+        <path d="M394 266l42-35M397 269l59 4M393 270l25 45M387 262l4-55M402 264l45-13M389 275l-24 38" stroke="#ffb32f" stroke-width="5"/>
+        <path d="M402 264l20-55M396 270l53 30M391 263l-22-42M398 269l6 61" stroke="#ffe6a0" stroke-width="2.5"/>
+      </g>
+      <g fill="#ffb32f"><circle cx="438" cy="230" r="5"/><circle cx="456" cy="273" r="4"/><circle cx="418" cy="315" r="4"/><circle cx="369" cy="220" r="3"/></g>
+      <path d="M0 420h600" stroke="#f4a62a" stroke-opacity=".45" stroke-width="3"/>
+    </svg>
+    <div class="visual-label">⚡ TENAGA • KETELITIAN • KUALITAS</div>
+  </div>
+</div></section>
+
+<section id="layanan"><div class="wrap">
+  <div class="kicker">Apa yang kami kerjakan</div><h2 class="heading">Layanan Bengkel Las</h2>
+  <p class="sub">Silakan konsultasikan kebutuhan dan model pekerjaan yang Anda inginkan.</p>
+  <div class="services">
+    <article class="service"><div class="ico">🏠</div><h3>Kanopi</h3><p>Pengerjaan kanopi untuk halaman rumah, carport, dan area usaha.</p></article>
+    <article class="service"><div class="ico">🚪</div><h3>Pagar & Teralis</h3><p>Pembuatan pagar, pintu besi, dan teralis sesuai kebutuhan.</p></article>
+    <article class="service"><div class="ico">🧰</div><h3>Rangka & Railing</h3><p>Pengerjaan rangka besi, railing, dan kebutuhan pengelasan lainnya.</p></article>
+  </div>
+</div></section>
+
+<section class="about" id="tentang"><div class="wrap about-grid">
+  <div><div class="kicker">Kenali usaha kami</div><h2 class="heading">Bengkel Las Berkah Jaya</h2><p class="sub">Kami siap membantu kebutuhan pengelasan dan pengerjaan besi Anda. Hubungi kami untuk berdiskusi mengenai model, ukuran, dan detail pekerjaan.</p></div>
+  <div class="about-card"><h3>Kontak pemilik</h3><p><strong style="color:#fff;font-size:1.2rem">Angga Pratama</strong></p><p>Untuk pertanyaan, konsultasi, dan pemesanan, silakan hubungi nomor WhatsApp yang tersedia.</p></div>
+</div></section>
+
+<section id="kontak"><div class="wrap">
+  <div class="kicker">Kami siap membantu</div><h2 class="heading">Hubungi Bengkel Kami</h2><p class="sub">Informasi kontak dan alamat Bengkel Las Berkah Jaya.</p>
+  <div class="contact-grid">
+    <div class="contact-item"><strong>Nama usaha</strong><p>Bengkel Las Berkah Jaya</p></div>
+    <div class="contact-item"><strong>Nama pemilik</strong><p>Angga Pratama</p></div>
+    <div class="contact-item"><strong>Telepon / WhatsApp</strong><p>+62 857-8116-9871</p></div>
+    <div class="contact-item"><strong>Alamat</strong><p>Kp. Pasar Selasa, RT 06/02, Desa Karihkil, Kecamatan Ciseeng, Kabupaten Bogor Barat.</p></div>
+  </div>
+  <div class="callout"><h2>Butuh jasa pengelasan?</h2><p>Hubungi Angga Pratama untuk konsultasi pekerjaan Anda.</p><a class="btn" href="https://wa.me/6285781169871?text=Halo%20Angga%20Pratama%2C%20saya%20ingin%20bertanya%20tentang%20jasa%20Bengkel%20Las%20Berkah%20Jaya." target="_blank" rel="noopener">Chat WhatsApp Sekarang</a></div>
+</div></section>
+</main>
+<footer>© <span id="year"></span> Bengkel Las Berkah Jaya · Angga Pratama</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
